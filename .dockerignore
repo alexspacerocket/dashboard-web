@@ -2,11 +2,14 @@ node_modules
 dist
 dist-ssr
 coverage
+e2e
 playwright-report
 test-results
 .git
 .gitignore
 .husky
 .vscode
+.env
+.env.*
 *.log
 .DS_Store
